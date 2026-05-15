@@ -1,0 +1,6 @@
+.venv/
+.idea/
+
+# Test files
+*.mp3
+*.pdf
